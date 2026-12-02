@@ -1,0 +1,12 @@
+{
+  "app": {
+    "name": "LingoMesh"
+  },
+  "common": {
+    "confirm": "确认",
+    "cancel": "取消"
+  },
+  "index": {
+    "title": "欢迎使用 LingoMesh"
+  }
+}

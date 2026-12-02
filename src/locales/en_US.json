@@ -1,0 +1,12 @@
+{
+  "app": {
+    "name": "LingoMesh"
+  },
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel"
+  },
+  "index": {
+    "title": "Welcome to LingoMesh"
+  }
+}
