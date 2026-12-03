@@ -7,6 +7,26 @@
     "cancel": "Cancel"
   },
   "index": {
-    "title": "Welcome to LingoMesh"
+    "title": "Welcome to LingoMesh",
+    "welcome": "Welcome back, {name}",
+    "userName": "Account",
+    "dept": "Department",
+    "post": "Post",
+    "roles": "Roles",
+    "noRoles": "No roles",
+    "logout": "Sign out"
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Sign in with your admin account",
+    "userName": "Account",
+    "password": "Password",
+    "userNamePlaceholder": "Enter your account",
+    "passwordPlaceholder": "Enter your password",
+    "submit": "Sign in",
+    "success": "Signed in",
+    "required": "Please enter account and password",
+    "failed": "Sign-in failed, please try again",
+    "captchaRequired": "Security verification required, please try again later"
   }
 }

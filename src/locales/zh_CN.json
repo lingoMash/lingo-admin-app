@@ -7,6 +7,26 @@
     "cancel": "取消"
   },
   "index": {
-    "title": "欢迎使用 LingoMesh"
+    "title": "欢迎使用 LingoMesh",
+    "welcome": "欢迎回来，{name}",
+    "userName": "账号",
+    "dept": "部门",
+    "post": "岗位",
+    "roles": "角色",
+    "noRoles": "暂无角色",
+    "logout": "退出登录"
+  },
+  "login": {
+    "title": "登录",
+    "subtitle": "使用后台账号登录",
+    "userName": "账号",
+    "password": "密码",
+    "userNamePlaceholder": "请输入账号",
+    "passwordPlaceholder": "请输入密码",
+    "submit": "登录",
+    "success": "登录成功",
+    "required": "请输入账号和密码",
+    "failed": "登录失败，请稍后重试",
+    "captchaRequired": "需要安全验证，请稍后重试"
   }
 }
