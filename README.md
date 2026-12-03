@@ -1,6 +1,6 @@
 # lingo-admin-app
 
-**lingo-admin 的移动端。** 基于 uni-app / Vue 3，与 PC 端共用同一条后端 API 与角色授权边界。
+**lingo-admin 的移动端。** 基于 uni-app / Vue 3，与 PC、后端共用同一条数据权限、工具调用与 Agent 权限授权链。
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Status](https://img.shields.io/badge/status-pre--release-orange)](ROADMAP.md)
