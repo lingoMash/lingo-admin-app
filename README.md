@@ -8,6 +8,8 @@
 
 公开代码仓：[后端](https://gitee.com/lingo_mash/lingo-admin-backend) · [PC 管理端](https://gitee.com/lingo_mash/lingo-admin-pc) · 本仓（移动端）。
 
+[English](README.en.md) | [中文](README.md)
+
 ## 当前状态
 
 已实现请求封装、登录、令牌刷新与本地存储（MS4）。业务页面按需补充；当前不承诺「三端功能对等」。
@@ -48,26 +50,6 @@ npm run type-check
 - 后端开启报文加密时，移动端需要与 PC 使用同一套 SM2 公钥配置；当前移动端默认按后端配置联调。
 - 后端 `[cors].allowed_origins` 与 WebSocket `allowed_origins` 需包含 H5 调试地址（如 `http://localhost:5173`）。
 
-## 参与贡献
-
-- [CONTRIBUTING.md](CONTRIBUTING.md)：开发环境、提交规范与门禁。
-- [SECURITY.md](SECURITY.md)：私密报告安全漏洞。
-- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)：社区行为准则。
-- [ROADMAP.md](ROADMAP.md) · [CHANGELOG.md](CHANGELOG.md)
-
 ## 许可
 
 Apache-2.0，详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
-
-## English
-
-**The mobile client for lingo-admin.** Built with uni-app and Vue 3, sharing the same backend API and authorization boundaries as the PC admin.
-
-Request wrapping, login, token refresh, and local storage are implemented; business pages will be added incrementally. Requires Node 20+ and npm:
-
-```bash
-npm install
-npm run dev:h5
-```
-
-The backend defaults to `http://localhost:8080`; override `VITE_API_BASE_URL` in `.env.local` for device debugging. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
