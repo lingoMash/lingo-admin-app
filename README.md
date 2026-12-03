@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/badge/status-pre--release-orange)](ROADMAP.md)
 [![uni-app](https://img.shields.io/badge/uni-app-Vue%203-2b9939)](https://uniapp.dcloud.net.cn/)
 
-公开代码仓：[后端](https://gitee.com/lingo_mash/lingo-admin-backend) · [PC 管理端](https://gitee.com/lingo_mash/lingo-admin-pc) · 本仓（移动端）。产品主仓为私有仓，不对外发布。
+公开代码仓：[后端](https://gitee.com/lingo_mash/lingo-admin-backend) · [PC 管理端](https://gitee.com/lingo_mash/lingo-admin-pc) · 本仓（移动端）。
 
 ## 当前状态
 
