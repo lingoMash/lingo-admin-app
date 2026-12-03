@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/badge/status-pre--release-orange)](ROADMAP.md)
 [![uni-app](https://img.shields.io/badge/uni-app-Vue%203-2b9939)](https://uniapp.dcloud.net.cn/)
 
-Public repositories: [backend](https://gitee.com/lingo_mash/lingo-admin-backend) · [PC admin](https://gitee.com/lingo_mash/lingo-admin-pc) · this repository (mobile).
+Public repositories: [backend](https://github.com/LingoMash/lingo-admin-backend) · [PC admin](https://github.com/LingoMash/lingo-admin-pc) · this repository (mobile).
 
 [English](README.md) | [中文](README.zh.md)
 
@@ -32,7 +32,7 @@ cp .env.example .env.local
 # edit VITE_API_BASE_URL, for example http://192.168.1.10:8080
 ```
 
-For backend setup, see [lingo-admin-backend](https://gitee.com/lingo_mash/lingo-admin-backend). The first login with `admin / admin123` is forced to change the password.
+For backend setup, see [lingo-admin-backend](https://github.com/LingoMash/lingo-admin-backend). The first login with `admin / admin123` is forced to change the password.
 
 ## Build
 
