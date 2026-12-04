@@ -10,6 +10,8 @@ Public repositories: [backend](https://github.com/LingoMash/lingo-admin-backend)
 
 [English](README.md) | [中文](README.zh.md)
 
+> If this project helps you, please consider giving it a star — it helps more teams find it.
+
 ## Status
 
 Request wrapping, login, token refresh, and local storage are implemented (MS4). Business pages will be added incrementally; feature parity across all clients is not yet promised.
