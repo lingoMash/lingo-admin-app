@@ -34,7 +34,7 @@ cp .env.example .env.local
 # 编辑 VITE_API_BASE_URL，例如 http://192.168.1.10:8080
 ```
 
-后端启动步骤见 [lingo-admin-backend](https://gitee.com/lingo_mash/lingo-admin-backend)。首次登录 `admin / admin123` 会强制改密。
+后端启动步骤见 [lingo-admin-backend](https://gitee.com/lingo_mash/lingo-admin-backend)。初始管理员 `admin` 的口令来自后端 `INITIAL_ADMIN_PASSWORD`；未设置时后端会在首次启动日志中随机生成并打印一次。首次登录会强制改密。
 
 ## 构建
 

@@ -34,7 +34,7 @@ cp .env.example .env.local
 # edit VITE_API_BASE_URL, for example http://192.168.1.10:8080
 ```
 
-For backend setup, see [lingo-admin-backend](https://github.com/LingoMash/lingo-admin-backend). The first login with `admin / admin123` is forced to change the password.
+For backend setup, see [lingo-admin-backend](https://github.com/LingoMash/lingo-admin-backend). The initial `admin` password comes from the backend `INITIAL_ADMIN_PASSWORD`; if unset, the backend prints a random one once at first startup. The first login is forced to change the password.
 
 ## Build
 
