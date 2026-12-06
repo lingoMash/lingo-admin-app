@@ -46,6 +46,17 @@ npm run type-check
 
 The WeChat Mini Program output is written to `dist/build/mp-weixin`. For the native app, open this directory in HBuilderX to run or cloud-build.
 
+## WeChat Mini Program
+
+H5 (`npm run build:h5` / `npm run dev:h5`) runs in a browser and only needs backend CORS configuration, whereas the WeChat Mini Program (`npm run build:mp-weixin`) requires WeChat DevTools and Mini Program appid/domain setup:
+
+- **Tooling & AppID:** Install [WeChat DevTools](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html). Set your `mp-weixin.appid` in `src/manifest.json` (use a test/sandbox AppID for local development; never commit real AppIDs or secrets).
+- **Build & Open:** Run `npm run build:mp-weixin`, then import `dist/build/mp-weixin` in WeChat DevTools.
+- **Local LAN Debugging:** Point the API base URL to your LAN IP (for example `http://192.168.1.100:8080`, not `localhost`) and enable **Details → Local Settings → Does not verify valid domain names** in WeChat DevTools.
+- **Common Errors:**
+  - *`request:fail url not in domain list`*: Add your API and WebSocket domains to the WeChat Mini Program admin console (`request` / `socket` legal domains), or disable domain verification in DevTools for local testing.
+  - *CORS errors in H5 vs. Mini Program*: H5 requires `[cors].allowed_origins` on the backend; Mini Program requests do not send browser `Origin` headers, so they are governed by WeChat's domain whitelist rather than CORS.
+
 ## Pairing with the backend
 
 - The mobile client only calls the backend REST and WebSocket APIs; it does not contain backend business code.
