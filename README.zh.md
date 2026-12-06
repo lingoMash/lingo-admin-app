@@ -46,6 +46,17 @@ npm run type-check
 
 微信小程序产物在 `dist/build/mp-weixin`；App 端请使用 HBuilderX 打开本目录后运行或云打包。
 
+## 微信小程序
+
+H5（`npm run build:h5` / `npm run dev:h5`）运行在浏览器中，只需配置后端 CORS；微信小程序（`npm run build:mp-weixin`）则需要微信开发者工具以及 AppID 和合法域名配置：
+
+- **工具与 AppID：** 安装[微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html)。在 `src/manifest.json` 中填写 `mp-weixin.appid`（本地开发可使用测试号 AppID，切勿提交真实 AppID 或密钥）。
+- **构建与导入：** 运行 `npm run build:mp-weixin`，然后在微信开发者工具中导入 `dist/build/mp-weixin` 目录。
+- **局域网本地调试：** 将接口地址指向局域网 IP（例如 `http://192.168.1.100:8080`，不要使用 `localhost`），并在微信开发者工具中勾选 **详情 → 本地设置 → 不校验合法域名**。
+- **常见报错与排查：**
+  - *`request:fail url not in domain list`*：在微信小程序后台配置 `request` / `socket` 合法域名，或本地调试时在开发者工具中勾选“不校验合法域名”。
+  - *H5 与小程序的 CORS 差异*：H5 调试需要后端配置 `[cors].allowed_origins`；小程序请求不走浏览器 CORS，而是受微信合法域名白名单限制。
+
 ## 与后端配对
 
 - 移动端只调用后端 REST 与 WebSocket，不包含业务后端代码。
